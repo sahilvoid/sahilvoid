@@ -2,9 +2,9 @@
 
 [![Sahil builds.](cards/hero.d57f97b5.svg)](https://codecampus.dpdns.org/)
 
-[![Starting small, in blue](cards/heatmap.eb5866cc.svg)](cards/heatmap.eb5866cc.svg)
+[![Starting small, in blue](cards/heatmap.929b309a.svg)](cards/heatmap.929b309a.svg)
 
-[![Last 12 months on GitHub](cards/activity.4324df77.svg)](cards/activity.4324df77.svg)
+[![Last 12 months on GitHub](cards/activity.82475dbb.svg)](cards/activity.82475dbb.svg)
 
 [![BUILD](cards/tile-1.ebc1fba9.svg)](https://github.com/sahil-void?tab=repositories)
 [![LIVE](cards/tile-2.33ab8fc2.svg)](https://codecampus.dpdns.org/)
